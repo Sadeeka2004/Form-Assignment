@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Form</title>
+    <style>
+        
+        form {
+            width: 60%;
+            margin: 0 auto;
+            background-color: #f1f1f1;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: inline-block;
+            width: 150px;
+            text-align: right;
+            margin-right: 10px;
+            font-weight:bold;
+                   }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="email"],
+        select {
+            width: 50%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 10px;
+        }
+
+        .gender-label{
+            margin-right: 15px;
+            }
+
+        button {
+            width: 48%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-right: 4%;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        input[type="submit"],
+        input[type="reset"]{
+            padding:12px;
+            border:none;
+            color:white;
+            font-size:16px;
+            margin-top:20px;
+            cursor:pointer;
+            width:48%;
+            border-radius:5px;
+            box-shadow:0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        input[type="submit"]{
+        background-color:#4CAF50;
+        }
+        input[type="reset"]{
+            background-color:red;
+            }
+        input[type="reset"]:hover{
+            background-color:darked;
+            }
+
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+    <form action="#">
+        <div class="section">
+        <h2>Account Information</h2>
+            
+            <label for="login">Login Name:</label>
+            <input type="text" id="login" name="login" required><br><br>
+
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br><br>
+            
+            <label for="confirm_password">Confirm Password:</label>
+            <input type="password" id="confirm_password" name="confirm_password" required>
+            <br><br>
+            
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required><br><br>
+        
+            <label for="confirm_email">Confirm Email:</label>
+            <input type="email" id="confirm_email" name="confirm_email" required>
+        </div><br><br>
+
+
+            
+        <div class="section">
+        <h2>Contact Information</h2>
+            
+            <label for="first_name">First Name:</label>
+            <input type="text" id="first_name" name="first_name" required><br><br>
+            
+            <label for="last_name">Last Name:</label>
+            <input type="text" id="last_name" name="last_name" required><br><br>
+    
+            <label for="address1">Address 1:</label>
+            <input type="text" id="address1" name="address1" required><br><br>
+            
+            <label for="address2">Address 2:</label>
+            <input type="text" id="address2" name="address2"><br><br>            
+
+            <label for="city">City:</label>
+            <input type="text" id="city" name="city" required><br><br>            
+
+            <label for="province">State or Province:</label>
+            <select id="province" name="province" required>
+                <option value="" disabled selected>Select your Province</option>
+                <option value="central">Central Province</option>
+                <option value="western">Western Province</option>
+                <option value="southern">Southern Province</option>
+                <option value="eastern">Eastern Province</option>
+                <option value="northern">Northern Province</option>
+                <option value="northwestern">Northwestern Province</option>
+                <option value="northeastern">Northeastern Province</option>
+                <option value="sabaragamuwa">Sabaragamuwa Province</option>
+                <option value="uva">Uva Province</option>
+            </select><br><br>
+            
+
+            <label for="zip">ZIP:</label>
+            <input type="text" id="zip" name="zip" placeholder="Enter 5-digit ZIP" required>
+            <br><br>
+            
+        
+            <label for="country">Country:</label>
+            <input type="text" id="country" name="country" required><br><br>
+            
+        
+                <label for="gender">Gender:</label>
+                <input type="radio" id="male" name="gender" value="male"> Male
+        <input type="radio" id="female" name="gender" value="female"> Female
+        </div><br><br>
+
+            
+       
+        <div class="section">
+            <h2>Misc. Information</h2>
+        
+            <label for="income">Annual Household Income:</label>
+            <select id="income" name="income" required>
+                 <option value="" disabled selected>Select...</option>
+                <option value="less_than_25000">Less than 25,000</option> 
+                <option value="25000_50000">25,000 - 50,000</option>        
+                <option value="50000_75000">50,000 - 75,000</option> 
+                <option value="75000_100000">75,000 - 100,000</option>  
+                <option value="100000_150000">100,000 - 150,000</option>
+                <option value="more_than_150000">More than 150,000</option>           
+            </select><br><br>
+            
+       
+            <label for="interests">Interests:</label>
+            <div class="checkbox-container">            
+            <input type="checkbox" id="shopping" name="interests" value="Shopping"> Shopping
+            <input type="checkbox" id="fashion" name="interests" value="Fashion"> Fashion
+            <input type="checkbox" id="sports" name="interests" value="Sports"> Sports
+            <input type="checkbox" id="travel" name="interests" value="Travel"> Travel
+        </div><br><br>
+            
+            
+            <label for="eye_color">Eye Color:</label>
+            <div class="checkbox-container">
+            <input type="checkbox" id="red" name="eye_color" value="Red"> Red
+            <input type="checkbox" id="green" name="eye_color" value="Green"> Green
+            <input type="checkbox" id="brown" name="eye_color" value="Brown"> Brown
+            <input type="checkbox" id="blue" name="eye_color" value="Blue"> Blue
+            <input type="checkbox" id="gold" name="eye_color" value="Gold"> Gold
+        </div><br><br>
+            
+        </div>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+            
+    </form>
+
+</body>
+</html>
